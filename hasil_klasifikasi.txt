@@ -1,0 +1,118 @@
+################################################################################
+#                    LAPORAN KLASIFIKASI KLAIM ASURANSI                        #
+#                    Generated: 2026-01-07 23:00:46                         #
+#                    Powered by Gemini AI                                      #
+################################################################################
+
+================================================================================
+                         HASIL KLASIFIKASI KLAIM
+================================================================================
+
+INFORMASI KLASIFIKASI:
+   Kategori        : Klaim Kesehatan
+   Kode            : KLAIM_KESEHATAN
+   Confidence      : 100.0%
+   Prioritas       : TINGGI
+
+RINGKASAN KASUS:
+   Budi Santoso mengajukan klaim untuk biaya pengobatan sebesar Rp 140.000.000. Ia mengalami nyeri dada dan sesak napas pada 15 Desember 2024, didiagnosa Acute Coronary Syndrome, dirawat inap di ICU selama 5 hari, dan menjalani prosedur pemasangan ring jantung di Rumah Sakit Pusat Pertamina.
+
+ALASAN KLASIFIKASI:
+   Klaim ini secara jelas berkaitan dengan biaya pengobatan, rawat inap di ICU, dan prosedur medis (Percutaneous Coronary Intervention/pemasangan ring jantung) akibat kondisi kesehatan (Acute Coronary Syndrome). Semua detail yang diberikan mengarah pada kategori klaim kesehatan.
+
+ENTITAS TERIDENTIFIKASI:
+   Nama Pengklaim  : Budi Santoso
+   Tanggal Kejadian: 15 Desember 2024
+   Lokasi          : Rumah Sakit Pusat Pertamina
+   Nominal Klaim   : Rp 140.000.000
+
+DOKUMEN DIPERLUKAN:
+   - KTP
+   - kartu asuransi
+   - surat rujukan
+   - kwitansi
+   - resume medis
+
+KETENTUAN KLAIM:
+   Batas Waktu     : 30 hari
+   Maksimum Klaim  : Rp 500.000.000
+
+REKOMENDASI:
+   Verifikasi kelengkapan dan keabsahan dokumen pendukung yang dilampirkan (KTP, Kartu Asuransi, Surat Rujukan, Resume Medis, Kwitansi asli pembayaran) dan proses klaim sesuai dengan ketentuan polis asuransi kesehatan yang berlaku.
+
+================================================================================
+================================================================================
+                         HASIL KLASIFIKASI KLAIM
+================================================================================
+
+INFORMASI KLASIFIKASI:
+   Kategori        : Klaim Kecelakaan
+   Kode            : KLAIM_KECELAKAAN
+   Confidence      : 100.0%
+   Prioritas       : TINGGI
+
+RINGKASAN KASUS:
+   Ahmad Wijaya mengalami kecelakaan lalu lintas pada 20 Desember 2024 di Jl. Sudirman KM 5, Jakarta Selatan, saat sepeda motornya ditabrak mobil pick-up. Akibatnya, ia mengalami patah tulang lengan kanan, luka robek di kepala, dan lecet, serta motornya rusak parah. Ia dirawat di RS Fatmawati dan menjalani operasi. Total biaya klaim diperkirakan Rp 53.000.000 (medis Rp 45.000.000 dan perbaikan motor Rp 8.000.000).
+
+ALASAN KLASIFIKASI:
+   Klaim ini secara eksplisit berjudul 'LAPORAN KLAIM KECELAKAAN LALU LINTAS' dan menjelaskan insiden tabrakan yang menyebabkan cedera fisik (patah tulang, luka robek) serta kerusakan properti (sepeda motor). Ini sesuai dengan definisi KLAIM_KECELAKAAN yang mencakup klaim akibat kecelakaan lalu lintas dan cedera fisik.
+
+ENTITAS TERIDENTIFIKASI:
+   Nama Pengklaim  : Ahmad Wijaya
+   Tanggal Kejadian: 20 Desember 2024
+   Lokasi          : Jl. Sudirman KM 5, Jakarta Selatan
+   Nominal Klaim   : Rp 53.000.000
+
+DOKUMEN DIPERLUKAN:
+   - KTP
+   - kartu asuransi
+   - laporan polisi
+   - foto kejadian
+   - surat keterangan medis
+
+KETENTUAN KLAIM:
+   Batas Waktu     : 14 hari
+   Maksimum Klaim  : Rp 200.000.000
+
+REKOMENDASI:
+   Verifikasi laporan polisi, resume medis, kwitansi RS, dan estimasi perbaikan kendaraan. Lakukan investigasi lebih lanjut jika diperlukan untuk menentukan pihak yang bertanggung jawab dan cakupan polis. Proses klaim untuk biaya medis dan kerusakan properti sesuai ketentuan polis kecelakaan.
+
+================================================================================
+
+================================================================================
+                         HASIL KLASIFIKASI KLAIM
+================================================================================
+
+INFORMASI KLASIFIKASI:
+   Kategori        : Klaim Jiwa
+   Kode            : KLAIM_JIWA
+   Confidence      : 100.0%
+   Prioritas       : SANGAT_TINGGI
+
+RINGKASAN KASUS:
+   Keluarga dari Almarhum Hendra Kusuma (No. Polis: JIW-2023-009999) mengajukan klaim santunan kematian sebesar Rp 500.000.000. Almarhum meninggal dunia pada 10 Desember 2024 di RS Cipto Mangunkusumo akibat komplikasi diabetes. Ahli waris yang mengajukan klaim adalah istri (Siti Rahayu) dan anak (Dimas Kusuma).
+
+ALASAN KLASIFIKASI:
+   Klaim ini secara eksplisit menyebutkan 'santunan kematian' dan 'meninggal dunia' untuk pemegang polis, yang merupakan karakteristik utama dari klaim asuransi jiwa. Nomor polis juga mengindikasikan jenis asuransi jiwa (JIW-).
+
+ENTITAS TERIDENTIFIKASI:
+   Nama Pengklaim  : Siti Rahayu (Ahli Waris)
+   Tanggal Kejadian: 10 Desember 2024
+   Lokasi          : RS Cipto Mangunkusumo
+   Nominal Klaim   : Rp 500.000.000
+
+DOKUMEN DIPERLUKAN:
+   - KTP ahli waris
+   - akta kematian
+   - polis asuransi
+   - surat keterangan ahli waris
+
+KETENTUAN KLAIM:
+   Batas Waktu     : 90 hari
+   Maksimum Klaim  : Rp 1.000.000.000
+
+REKOMENDASI:
+   Verifikasi kelengkapan dan keabsahan dokumen yang dilampirkan (Akta Kematian, Surat Keterangan Ahli Waris, Polis Asuransi asli, KTP ahli waris, Kartu Keluarga). Lakukan validasi data ahli waris dan penyebab kematian sesuai ketentuan polis. Proses pembayaran santunan setelah semua persyaratan terpenuhi dan divalidasi.
+
+================================================================================
+
